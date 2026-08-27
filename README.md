@@ -1,15 +1,14 @@
 # Hi there, I'm Biswajit Mohapatra 👋
 
-Full-Stack Software Development Engineer with hands-on experience architecting backend services, C#.NET Web APIs, and networking protocol stacks (OSI Model, TCP/IP, WebSockets), alongside building front-end interfaces with TypeScript and React. Proficient in C/C++, Python, and MongoDB, with a strong track record in system debugging across the stack.
+Full-Stack Software Development Engineer with hands-on experience architecting backend services, C#.NET Web APIs, and networking protocol stacks (OSI Model, TCP/IP, Web-Sockets), alongside building front-end interfaces with TypeScript and React. Proficient in C/C++, Python, and MongoDB, with a strong track record in system debugging across the stack.
 
 ---
 
 ### 🚀 What I Do
 
-- 💼 **Currently:** Assistant System Engineer L2 @ **Capsitech**, contributing to **ActingOffice** — a UK-based multi-tenant practice management platform used by accounting practices including Debitam, Corola, Bells, and myBella.
 - 💻 **Full-Stack Engineering:** Building backend modules in C#.NET Core and frontend features in TypeScript/React.
 - ⚙️ **Backend & APIs:** Diagnosing multi-layered software defects, optimizing MongoDB aggregation queries, and resolving complex data-concurrency issues.
-- 🏗️ **Architecture:** Participating in the platform's migration from a monolithic architecture to microservices — service decomposition and API design.
+- 🏗️ **Architecture:** Contributing to migrations from monolithic architectures to microservices — service decomposition and API design.
 - 🤖 **AI-Assisted Workflows:** Integrating tools like GitHub Copilot and Claude for rapid bug triaging, test-plan generation, unit test generation, and documentation.
 
 ---
