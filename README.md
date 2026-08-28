@@ -1,7 +1,7 @@
 # Hi there, I'm Biswajit Mohapatra 👋
 
 Full-Stack Software Development Engineer with hands-on experience architecting backend services, C#.NET Web APIs, and networking protocol stacks (OSI Model, TCP/IP, Web-Sockets), alongside building front-end interfaces with TypeScript and React. Proficient in C/C++, Python, and MongoDB, with a strong track record in system debugging across the stack.
-
+<p><img src="https://komarev.com/ghpvc/?username=codebybiswajit&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" /></p>
 ---
 
 ### 🚀 What I Do
