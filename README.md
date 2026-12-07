@@ -1,7 +1,8 @@
 <!-- ============ 1. HERO BANNER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Biswajit%20Mohapatra&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20.NET%20Core%20%26%20React%20%7C%20Payments%2C%20OAuth%20%26%20Secure%20APIs&descSize=18&descAlignY=60&descColor=00d9ff" width="100%" alt="Banner" />
+<h1>Biswajit Mohapatra</h1>
+<p><b>Software Engineer</b> | .NET Core &amp; React | Payments, OAuth &amp; Secure APIs</p>
 
 <!-- ============ 2. ANIMATED INTRODUCTION ============ -->
 <a href="https://github.com/codebybiswajit">
@@ -162,12 +163,7 @@ A real-time messaging app built on **bidirectional WebSocket streaming**, with c
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=codebybiswajit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codebybiswajit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="Top Languages" />
-
 <img src="https://streak-stats.demolab.com/?user=codebybiswajit&theme=tokyonight&hide_border=true&background=0d1117" width="70%" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codebybiswajit&theme=react-dark&bg_color=0d1117&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 
 </div>
 
@@ -175,12 +171,6 @@ A real-time messaging app built on **bidirectional WebSocket streaming**, with c
 
 <!-- ============ 9. ACHIEVEMENTS ============ -->
 ## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=codebybiswajit&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="Trophies" />
-
-</div>
 
 - 🧾 Built the **P11D Data Request** module from scratch for a live UK tax platform
 - 🏦 Replaced falsifiable bank-statement uploads with a **Yodlee bank connection**
@@ -224,6 +214,5 @@ A real-time messaging app built on **bidirectional WebSocket streaming**, with c
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22+%E2%80%94+Kent+Beck" alt="Quote" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
